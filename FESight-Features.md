@@ -16,3 +16,6 @@
 * Automatically track objectives completed.
 * Allow you to disable features you don't need.
 * Automatically resize the window based on only what's needed.
+
+Here is an example of what FESight currently look like. Note in this seed I've obtained the Pan and Baron Key. PushBToJump is on, so Clear Hook Route and Magma Cave are available despite lacking those Key Ttems. I've manually checked off chests in Tower of Zot and Castle Eblan.
+![fe_sight_example](https://user-images.githubusercontent.com/99065165/154332859-f076c4de-e529-4f4c-96da-b002bcb3b731.png)
