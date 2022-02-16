@@ -23,14 +23,13 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
 - Go to Config -> Customize
      - ![fe_sight_customize_1](https://user-images.githubusercontent.com/99065165/154325748-4f96f1ba-6f16-477a-b6a4-40516938b630.png)
 - Click Accept background input and leave From controller only blank. This will allow your controller and hotkeys to go to BizHawk even when you are focused on another window like a web browser, document guide, or discord. (Again, highly recommend clearing out all unnecessary hotkeys from step 2 above.)
-     - ![fe_sight_hotkeys_2](https://user-images.githubusercontent.com/99065165/154324549-56c38e8c-d5fc-48d3-a1fe-0a71a791af08.png)
+     - ![fe_sight_customize_2](https://user-images.githubusercontent.com/99065165/154327517-5ef93c6a-7f54-41f1-9ba1-c8bf381dae34.png)
+
 
 
 **4. Step up your Display**
  - This is really personal preference at this point. The square box may make things easier on restreamers.
- - Go to Config -> Display.
-     - ![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322177-538908ed-5725-4a1a-90d0-4c3d162c75ad.png)
-     - I personally choose 1:1 pixel size and 3x Window view size. It's similar to how I had snes9x set up. This will give you a square window instead of a slight rectangle. It will take up a bit less than half the screen on a 1080p display.
+ - I personally choose 1:1 pixel size and 3x Window view size. It's similar to how I had snes9x set up. This will give you a square window instead of a slight rectangle. It will take up a bit less than half the screen on a 1080p display.
          - Choose Config -> Display
              - ![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322629-d23b5325-4a09-46a0-8c63-a7ae73b5c0c0.png)
          - Choose Use 1:1 pixel size
@@ -38,6 +37,6 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
          - Choose View -> 3x
              - ![fe_sight_display](https://user-images.githubusercontent.com/99065165/154326490-761b9a79-bf9f-47a2-be28-008eca15458b.png)
 
-
+**5. Go play Free Enterprise!**
 
 
