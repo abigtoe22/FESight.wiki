@@ -5,8 +5,8 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
 **1. Set up your controller**
  - You must load a seed so that BizHawk knows you're setting up a controller for SNES emulation.
  - Go to Config -> Controller.
+     - ![fe_sight_controller](https://user-images.githubusercontent.com/99065165/154319130-a1730385-a993-40ea-b6a3-d225fda25798.png)
      - The Player 1 Tab should be selected. Click on the spot for P1 Up.
-          - ![fe_sight_controller](https://user-images.githubusercontent.com/99065165/154319130-a1730385-a993-40ea-b6a3-d225fda25798.png)
      - Press the key or button on your gamepad for up, and then each subsequent button as it automatically tabs through the list. Done!
          - ![fe_sight_controller_2](https://user-images.githubusercontent.com/99065165/154319151-3d21cdb6-abf6-4b6e-8f34-9b7a2b96beea.png)
      - Recommendation: Click the "Console" tab and set a key combination for Reset. (I use Ctrl+Shift+A.)
