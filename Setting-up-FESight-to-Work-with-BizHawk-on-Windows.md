@@ -6,6 +6,7 @@
     - Download BizHawk 2.7. Click on the "Windows binary" link [found here](https://tasvideos.org/BizHawk/ReleaseHistory#Bizhawk27).
     - Unzip the .zip file wherever you would like to keep BizHawk on your computer. It's easier to avoid using locations that require administrative privileges like Program Files because BizHawk will want to write temporary files to its own directory. Keep track of the location to which you extracted the .zip file.
     - Run EmuHawk.exe from BizHawk folder just to make sure everything loads fine. Try loading a seed to test.
+    - You may wish to do some initial configuration for BizHawk to make running FE more convenient. I've outlined the settings I use in this section: [[Configuring BizHawk to run Free Enterprise Seeds|Configuring BizHawk to run Free Enterprise Seeds]]
 
 3. Download the latest FESight.zip from my repo here: https://github.com/abigtoe22/FESight/releases
 
