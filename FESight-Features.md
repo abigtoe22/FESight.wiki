@@ -12,7 +12,7 @@
 **What does FESight currently not do (but wants to do in the future)?**
 
 * Only show trap chest locations that are available.
-* Track character locations.
+* Track character locations (manually at first, automatically if it becomes race legal).
 * Automatically track objectives completed.
 * Allow you to disable features you don't need.
 * Automatically resize the window based on only what's needed.
