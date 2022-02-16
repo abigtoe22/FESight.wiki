@@ -1,2 +1,2 @@
-- [[Configuring BizHawk for running Free Enterprise|Configuring BizHawk for running Free Enterprise]]
+- [[Setting up FESight to Work with BizHawk on Windows|Setting up FESight to Work with BizHawk on Windows]]
 - [Configuring BizHawk for running Free Enterprise](Configuring BizHawk for running Free Enterprise)
