@@ -3,6 +3,7 @@
 - [[FESight Features|FESight Features]]
 
 **Acknowledgements**
-- Thank you SchalaKitty for your permission to use your amazing icons.
-- Thank you BigDunka for letting me use your tracker's layout for the basis of FESight's layout.
-- Thank you simbu, Mecha, Aexoden, Wylem, ZoeVermilion for general discussion and clarification on auto tracking for Free Enterprise.
+- Thank you SchalaKitty for your permission to use the amazing icons from [[your tracker|https://schala-kitty.net/ff4fe-tracker/]].
+- Thank you BigDunka for letting me use [[your tracker's|https://ff4fetracker.dunka.net/]] layout for the basis of FESight's layout.
+- Thank you simbu for working with me on the [[Chrono stat website|https://chrono.abigtoe.org]] project. It got me interested in coding for FE tools again.
+- Mecha, Aexoden, Wylem, ZoeVermilion for general discussion and clarification on auto tracking for Free Enterprise.
