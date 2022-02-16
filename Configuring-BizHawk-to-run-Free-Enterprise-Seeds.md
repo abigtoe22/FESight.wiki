@@ -30,12 +30,12 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
 **4. Set up your Display**
  - This is really personal preference at this point. The square box may make things easier on restreamers.
  - I personally choose 1:1 pixel size and 3x Window view size. It's similar to how I had snes9x set up. This will give you a square window instead of a slight rectangle. It will take up a bit less than half the screen on a 1080p display.
-         - Choose Config -> Display
-             - ![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322629-d23b5325-4a09-46a0-8c63-a7ae73b5c0c0.png)
-         - Choose Use 1:1 pixel size
-             - ![fe_sight_display_2](https://user-images.githubusercontent.com/99065165/154326395-f03a8fbc-a644-4896-8d33-f0b9f5d5436c.png)
-         - Choose View -> 3x
-             - ![fe_sight_display](https://user-images.githubusercontent.com/99065165/154326490-761b9a79-bf9f-47a2-be28-008eca15458b.png)
+     - Choose Config -> Display
+         - ![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322629-d23b5325-4a09-46a0-8c63-a7ae73b5c0c0.png)
+     - Choose Use 1:1 pixel size
+         - ![fe_sight_display_2](https://user-images.githubusercontent.com/99065165/154326395-f03a8fbc-a644-4896-8d33-f0b9f5d5436c.png)
+     - Choose View -> 3x
+         - ![fe_sight_display](https://user-images.githubusercontent.com/99065165/154326490-761b9a79-bf9f-47a2-be28-008eca15458b.png)
 
 **5. Go play Free Enterprise!**
 
