@@ -21,22 +21,23 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
 
 **3. Set up Background Input**
 - Go to Config -> Customize
-     - ![fe_sight_customize_1](https://user-images.githubusercontent.com/99065165/154323910-b0ad2a75-74c2-485c-9c91-b7f72e1eb957.png)
+     - ![fe_sight_customize_1](https://user-images.githubusercontent.com/99065165/154325748-4f96f1ba-6f16-477a-b6a4-40516938b630.png)
 - Click Accept background input and leave From controller only blank. This will allow your controller and hotkeys to go to BizHawk even when you are focused on another window like a web browser, document guide, or discord. (Again, highly recommend clearing out all unnecessary hotkeys from step 2 above.)
      - ![fe_sight_hotkeys_2](https://user-images.githubusercontent.com/99065165/154324549-56c38e8c-d5fc-48d3-a1fe-0a71a791af08.png)
 
 
 **4. Step up your Display**
+ - This is really personal preference at this point. The square box may make things easier on restreamers.
  - Go to Config -> Display.
-     - 
-![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322177-538908ed-5725-4a1a-90d0-4c3d162c75ad.png)
-     - This is really personal preference.
+     - ![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322177-538908ed-5725-4a1a-90d0-4c3d162c75ad.png)
      - I personally choose 1:1 pixel size and 3x Window view size. It's similar to how I had snes9x set up. This will give you a square window instead of a slight rectangle. It will take up a bit less than half the screen on a 1080p display.
          - Choose Config -> Display
              - ![fe_sight_display_1](https://user-images.githubusercontent.com/99065165/154322629-d23b5325-4a09-46a0-8c63-a7ae73b5c0c0.png)
          - Choose Use 1:1 pixel size
-         - Choose Config -> View -> 3x
-             - ![fe_sight_display](https://user-images.githubusercontent.com/99065165/154322978-1e5da8df-a540-48a0-9c6a-fab925091bb4.png)
+             - ![fe_sight_display_2](https://user-images.githubusercontent.com/99065165/154326395-f03a8fbc-a644-4896-8d33-f0b9f5d5436c.png)
+         - Choose View -> 3x
+             - ![fe_sight_display](https://user-images.githubusercontent.com/99065165/154326490-761b9a79-bf9f-47a2-be28-008eca15458b.png)
+
 
 
 
