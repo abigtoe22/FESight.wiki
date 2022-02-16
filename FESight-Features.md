@@ -1,6 +1,6 @@
 **What does FESight currently do?**
 
-* Automatically tracks Key Items.
+* Automatically tracks Key Items obtained.
 * Automatically tracks Key Items used.
 * Automatically tracks which Key Item Location checks are currently available and unchecked.
     * For example, Troia castle only shows up if Knofree is off. Underground locations only show up once you've obtained the Magma Key or clicked on [Clear Hook Route]. Moon locations only show up once you have obtained the Darkness Crystal.
