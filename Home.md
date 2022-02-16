@@ -1,2 +1,3 @@
 - [[Setting up FESight to Work with BizHawk on Windows|Setting up FESight to Work with BizHawk on Windows]]
 - [[Configuring BizHawk to run Free Enterprise Seeds|Configuring BizHawk to run Free Enterprise Seeds]]
+- [[FESight Features|FESight Features]]
