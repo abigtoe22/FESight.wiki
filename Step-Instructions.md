@@ -1,1 +1,10 @@
-# Setting up FESight to Work with BizHawk
+# Setting up FESight to Work with BizHawk on Windows
+
+**Note: If you already normally use BizHawk to run FE, skip to step 5.**
+
+1. Follow the instructions to download and run BizHawk from this page: https://tasvideos.org/BizHawk. I'll summarize the steps here:
+    a. You will need to download and install their [prereqs package](https://github.com/TASEmulators/BizHawk-Prereqs/releases) first. Download the .zip file on that page and run bizhawk_prereqs.exe. Note: It is an unsigned installer, Windows Defender will warn you of an unknown publisher, it is safe to proceed. The installer will install a Visual Studio C++ redistributable package, and prompt your computer to download .NET Framework 3.5 from Windows update. (It is possible your Windows installation already meets these prerequisites, so you can skip to trying to run Bizhawk first and then come back to this step.)
+2. Download BizHawk 2.7. Click on the "Windows binary" link [found here](https://tasvideos.org/BizHawk/ReleaseHistory#Bizhawk27).
+3. Unzip the .zip file wherever you would like to keep BizHawk on your computer. It's easier to avoid using locations that require administrative privileges like Program Files because BizHawk will want to write temporary files to its own directory. Keep track of the location to which you extracted the .zip file.
+4. Run EmuHawk.exe from BizHawk folder just to make sure everything loads fine. Try loading a seed to test.
+
