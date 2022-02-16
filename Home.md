@@ -3,6 +3,8 @@
 - [[Configuring BizHawk to run Free Enterprise Seeds|Configuring BizHawk to run Free Enterprise Seeds]]
 - [[FESight Features|FESight Features]]
 
+If you intend to race with FESight. Please practice with it first so you can get used to its personality.
+
 **Acknowledgements**
 - Thank you SchalaKitty for your permission to use the amazing icons from [[your tracker|https://schala-kitty.net/ff4fe-tracker/]].
 - Thank you BigDunka for letting me use [[your tracker's|https://ff4fetracker.dunka.net/]] layout for the basis of FESight's layout.
