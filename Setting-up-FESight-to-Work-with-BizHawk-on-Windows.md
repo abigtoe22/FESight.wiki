@@ -17,3 +17,10 @@
 
 8. In the EmuHawk top-level folder go to Tools -> External Tools -> FESight.
 ![fesight_load](https://user-images.githubusercontent.com/99065165/154312021-1c856ecd-7a48-46e8-b579-549eb13b468d.png)
+
+9. Click "Yes" on the dialog asking you to confirm loading the plugin.
+![confirm_loading](https://user-images.githubusercontent.com/99065165/154312486-6bd29750-633f-4a86-b76a-897a75702b8f.png)
+
+10. That's it! You should see a window something like the following with Key Items, Locations, Objectives, and a Timer.
+![fe_sight_example](https://user-images.githubusercontent.com/99065165/154312711-b769d662-8e39-48d9-be4a-4849b9534330.png)
+
