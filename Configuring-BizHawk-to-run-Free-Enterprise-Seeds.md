@@ -27,7 +27,7 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
 
 
 
-**4. Step up your Display**
+**4. Set up your Display**
  - This is really personal preference at this point. The square box may make things easier on restreamers.
  - I personally choose 1:1 pixel size and 3x Window view size. It's similar to how I had snes9x set up. This will give you a square window instead of a slight rectangle. It will take up a bit less than half the screen on a 1080p display.
          - Choose Config -> Display
