@@ -4,6 +4,7 @@
 * Automatically tracks Key Items used.
 * Automatically tracks which Key Item Location checks are currently available and unchecked.
     * For example, Troia castle only shows up if Knofree is off. Underground locations only show up once you've obtained the Magma Key or clicked on [Clear Hook Route]. Moon locations only show up once you have obtained the Darkness Crystal.
+* Correctly displays available Key Item Location changes when PushBToJump is enabled.
 * Automatically populates what objectives are required by the seed and how many objectives must be completed.
 * Provides an interface for manually checking off trapped chests.
 * Provides a stopwatch timer.
@@ -17,5 +18,14 @@
 * Allow you to disable features you don't need.
 * Automatically resize the window based on only what's needed.
 
-Here is an example of what FESight currently look like. Note in this seed I've obtained the Pan and Baron Key. PushBToJump is on, so Clear Hook Route and Magma Cave are available despite lacking those Key Ttems. I've manually checked off chests in Tower of Zot and Castle Eblan.
-![fe_sight_example](https://user-images.githubusercontent.com/99065165/154332859-f076c4de-e529-4f4c-96da-b002bcb3b731.png)
+**Here is an example of FESight.**
+* Note in this seed - 
+    * Obtained the Pan and Baron Key.
+    * PushBToJump is on, so Clear Hook Route and Magnes Cave are available despite lacking those Key Ttems.
+    * Knofree is on and I have not clicked the D. Mist icon, so Mist Village is not an available location.
+    * I've manually checked off chests in Tower of Zot and Castle Eblan.
+    * Rescued the hostage on Mt. Hobs and manually checked off that objective.
+    * Not obtained underground or moon access, yet those trap locations are still displayed it's only checking KTrap. Showing only available Trap chest locations will come in the future.
+    * Allowed my stopwatch timer to run for 2 minutes and 10 seconds.
+![fe_sight_example](https://user-images.githubusercontent.com/99065165/154333698-16865051-ca53-4758-9f2b-8b4005be16f2.png)
+
