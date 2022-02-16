@@ -16,7 +16,8 @@ BizHawk was first created as a TAS emulator (TAS stands for Tool-assisted Speedr
 - Go to Config -> Hotkeys.
      - ![fe_sight_hotkeys_1](https://user-images.githubusercontent.com/99065165/154323165-47cef029-8e87-4a02-bb58-10c7fb69e7d4.png)
 - I personally click on the first box and then press escape over and over to disable every hotkey. I already set up a reset hotkey, and I don't want anything else. I repeat this for every tab on the hotkeys configuration window. This is especially because in the next step below I set up allowing background input when BizHawk is not focused (which I highly recommend).
-     - ![fe_sight_hotkeys_2](https://user-images.githubusercontent.com/99065165/154323380-26221626-0d6f-4af5-ac1b-d28935e78e60.png)
+        - ![fe_sight_hotkeys_2](https://user-images.githubusercontent.com/99065165/154325365-cd52523c-0038-40a2-a554-3f9c2f9d6706.png)
+
 
 **3. Set up Background Input**
 - Go to Config -> Customize
