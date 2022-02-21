@@ -6,27 +6,29 @@
     * For example, Troia castle only shows up if Knofree is off. Underground locations only show up once you've obtained the Magma Key or clicked on [Clear Hook Route]. Moon locations only show up once you have obtained the Darkness Crystal.
 * Correctly displays available Key Item Location changes when PushBToJump is enabled.
 * Automatically populates what objectives are required by the seed and how many objectives must be completed.
+* Automatically tracks which objectives are complete.
 * Provides an interface for manually checking off trapped chests.
+    * Trapped chest locations automatically show up when they become available.
 * Provides a stopwatch timer.
-    * Note: This stopwatch timer is based on how much time has elapsed based on the time of day it was on your computer when you press start. So if there is any skipping or lag in BizHawk or FESight the timer will still be accurate.
+    * Note: This stopwatch timer is based on how much time has elapsed based on the time of day it was on your computer when you press start. So if there is any skipping or lag in BizHawk or FESight the timer will still be accurate. The stopwatch acts independently of the emulator or anything in the seed. Closing the FESight plugin window or the emulator will reset the timer.
 
 **What does FESight currently not do (but wants to do in the future)?**
 
-* Only show trap chest locations that are available.
 * Track character locations (manually at first, automatically if it becomes race legal).
-* Automatically track objectives completed.
 * Allow you to disable features you don't need.
 * Automatically resize the window based on only what's needed.
 
 **Here is an example of FESight.**
 * Note in this seed - 
-    * Obtained the Pan and Baron Key.
-    * PushBToJump is on, so Clear Hook Route and Magnes Cave are available despite lacking those Key Ttems.
+    * Not clicked on the Pass (it is not tracked automatically).
+    * Obtained the Hook, Darkness Crystal, Twin Harp, Tower Key, Luca Key, Adamant, Legend Sword, Pan.
+    * Used the Hook and Tower Key.
     * Knofree is on and I have not clicked the D. Mist icon, so Mist Village is not an available location.
-    * I've manually checked off chests in Tower of Zot and Castle Eblan.
-    * Rescued the hostage on Mt. Hobs and manually checked off that objective.
-    * Not obtained underground or moon access, yet those trap locations are still displayed. It's only checking KTrap. Showing only available Trap chest locations will come in the future.
-    * Allowed my stopwatch timer to run for 2 minutes and 10 seconds.
+    * I've manually checked off chests in the overworld and underground.
+    * Lunar Subeterrane traps are not shown because neither Kmoon, Kunsafe, nor Kunsafer are on.
+    * Completed the last four objectives in the objective list.
+    * Obtained the Crystal because four objectives were required.
+    * Allowed my stopwatch timer to run for 1 minute and 35 seconds.
 ![fe_sight_example](https://user-images.githubusercontent.com/99065165/154874837-1a57f885-1391-417f-be09-d3803abce3de.png)
 
 
