@@ -27,5 +27,6 @@
     * Rescued the hostage on Mt. Hobs and manually checked off that objective.
     * Not obtained underground or moon access, yet those trap locations are still displayed. It's only checking KTrap. Showing only available Trap chest locations will come in the future.
     * Allowed my stopwatch timer to run for 2 minutes and 10 seconds.
-![fe_sight_example](https://user-images.githubusercontent.com/99065165/154333698-16865051-ca53-4758-9f2b-8b4005be16f2.png)
+![fe_sight_example](https://user-images.githubusercontent.com/99065165/154874837-1a57f885-1391-417f-be09-d3803abce3de.png)
+
 
