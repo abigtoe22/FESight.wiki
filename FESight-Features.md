@@ -20,7 +20,7 @@
 
 **Here is an example of FESight.**
 * Note in this seed - 
-    * Not clicked on the Pass (it is not tracked automatically).
+    * Not clicked on the Pass (it is not a Key Item and so not tracked automatically).
     * Obtained the Hook, Darkness Crystal, Twin Harp, Tower Key, Luca Key, Adamant, Legend Sword, Pan.
     * Used the Hook and Tower Key.
     * Knofree is on and I have not clicked the D. Mist icon, so Mist Village is not an available location.
